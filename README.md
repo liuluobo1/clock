@@ -172,3 +172,9 @@ Version=103
 | `Clock32.exe` | 主程序（约 170 KB，单文件） |
 | `Clock32.ini` | 配置（首次运行后自动生成） |
 | `Clock32-README.md` | 本文档 |
+
+---
+
+## 许可证
+
+本项目以 [MIT + No Capture License 1.1（MITNC-1.1）](LICENSE) 许可发布。MITNC-1.1 是 source-available 许可，不是 OSI 认证的开源许可证。
